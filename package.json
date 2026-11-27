@@ -10,7 +10,7 @@
   "url": "https://github.com/Xenoidaaa/XenoDark.git"
 },
   "engines": {
-    "vscode": "^1.125.0"
+    "vscode": "^1.100.0"
   },
   "categories": [
     "Themes"
